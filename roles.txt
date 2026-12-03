@@ -1,0 +1,8 @@
+# Rogue role list. One player per line: Display Name, tier, dj
+# tier = member | vip | staff | owner. Add ", dj" at the end for the DJ flag.
+# Copy each display name from the player's VRChat profile; never retype it.
+# Comment lines start with "# " (hash and a space) or "//". The world reloads this file every 10 minutes.
+# Examples (remove the "# " to use a line):
+# KIRO, owner, dj
+# Resident DJ Name, vip, dj
+# Staff Name, staff
